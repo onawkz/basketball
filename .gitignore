@@ -221,3 +221,9 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+# 影片不要上傳（檔案太大）
+*.mp4
+*.mov
+*.avi
+*.MP4
+*.MOV
