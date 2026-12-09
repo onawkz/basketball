@@ -2,9 +2,9 @@ import csv
 import matplotlib.pyplot as plt
 
 # ===== 設定區 =====
-CSV_IN      = "shot1_angles.csv"
-SHOTS_OUT   = "shot1_shots.csv"
-PNG_OUT     = "shot1_shots.png"
+CSV_IN      = "shot2_angles.csv"
+SHOTS_OUT   = "shot2_shots.csv"
+PNG_OUT     = "shot2_shots.png"
 WRIST_SIDE  = "R"     # 投籃手（判斷出手）
 KNEE_SIDE   = "L"     # 用面向鏡頭那一側的膝蓋（判斷下蹲）
 WRIST_MIN   = 0.60    # 手腕高度要超過這個值才算高峰

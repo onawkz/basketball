@@ -4,9 +4,9 @@ from mediapipe.tasks import python
 from mediapipe.tasks.python import vision
 
 # ===== 設定區：只要改這裡 =====
-VIDEO_IN  = "shot1.mp4"                    # 你的影片檔名
-VIDEO_OUT = "shot1_pose.mp4"               # 畫好線的影片
-CSV_OUT   = "shot1_angles.csv"             # 每一幀的數據
+VIDEO_IN  = "shot2.mp4"                    # 你的影片檔名
+VIDEO_OUT = "shot2_pose.mp4"               # 畫好線的影片
+CSV_OUT   = "shot2_angles.csv"             # 每一幀的數據
 MODEL     = "pose_landmarker_heavy.task"   # 想先快速測試可換成 lite
 # =============================
 

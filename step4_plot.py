@@ -2,8 +2,8 @@ import csv
 import matplotlib.pyplot as plt
 
 # ===== 設定區 =====
-CSV_IN  = "shot1_angles.csv"
-PNG_OUT = "shot1_chart.png"
+CSV_IN  = "shot2_angles.csv"
+PNG_OUT = "shot2_chart.png"
 SIDE    = "L"          # 投籃手：右手 R，左手 L
 MIN_VIS = 0.5          # 可見度低於這個值的點不採用
 SMOOTH  = 5            # 平滑程度：前後各取幾幀平均（0 = 不平滑）
